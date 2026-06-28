@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class Dice_Combinations {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
